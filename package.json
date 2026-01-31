@@ -1,0 +1,17 @@
+{
+    "name": "antigravity-webchat-lite",
+    "version": "1.0.0",
+    "description": "Minimal Antigravity webchat client with neon blue theme",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "better-sqlite3": "^12.6.2",
+        "express": "^5.2.1"
+    }
+}
